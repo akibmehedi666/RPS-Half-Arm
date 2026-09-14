@@ -23,8 +23,8 @@ print("Using GPU: ", tf.config.experimental.list_physical_devices('GPU'))
 # Loading the data:  
 # 	if DATA_SOURCE is 'tfds' => downloads the official tfds dataset.  
 # 	if DATA_SOURCE is 'local_folder' => uses dataset contained in LOCAL_DATASET_DIR
-DATA_SOURCE = 'tfds'  
-LOCAL_DATASET_DIR = 'datasets/donbonjenbi_RPS_dataset2'
+DATA_SOURCE = 'local_folder'  
+LOCAL_DATASET_DIR = 'datasets/my_dataset_split'
 CLASS_NAMES = ['rock','paper','scissors','none'] # only grabs from folders that match these names
 REFRESH_DATASET = False # set this to true for the first run colab. it will load a local copy of the training data from G-drive to local folder before running training.  
 

@@ -7,7 +7,7 @@ body {
 }
 
 .site_wrapper {
-	width: 525px;
+	width: 750px;
 	text-align: center;
 	margin: 0px auto;
 	/*border: 1px rgba(0,255,0,1) solid;*/
@@ -21,7 +21,7 @@ body {
 .intro_block {
 	margin: 0px auto;
 	height: 100%;
-	width: 525px;
+	width: 750px;
 /*	border: 1px rgba(0,255,255,1) dashed;*/
 
 }
@@ -62,8 +62,8 @@ body {
 #content_frame {
 	/*position: relative;*/
 	margin: 0px auto;
-	width: 517px;
-	height: 405px;
+	width: 742px;
+	height: 574px;
 	background-color: #eee;
 	border: 0px rgba(0,0,0,1) solid;
 	z-index: 1;
@@ -72,8 +72,8 @@ body {
 .video_container {
 	position: absolute;
 	margin: 0px auto;
-	width: 500px;
-	height: 375px;
+	width: 725px;
+	height: 544px;
 	/*border: 1px rgba(255,0,0,1) solid;*/
 }
 
@@ -110,19 +110,19 @@ body {
 
 #pred_text {
 	position: absolute;
-	top: 15px;
-	left: 50px;
+	top: 22px;
+	left: 72px;
 	z-index: 3;
 	color: #4B56F6;
-	font-size: 18px;
+	font-size: 24px;
 }
 
 #pred_box {
 	position: absolute;
-	top: 38px;
-	left: 38px;
-	width: 192px;
-	height: 192px;
+	top: 55px;
+	left: 55px;
+	width: 278px;
+	height: 278px;
 	z-index: 3;
 	border: 1.25px dashed;
 	border-color: #4B56F6;
