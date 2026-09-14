@@ -71,8 +71,6 @@ The project relies on the following technologies, each fulfilling a specific rol
 Rock-Paper-Scissors-Webcam/
 ├── README.md                           # Project documentation
 ├── requirements.txt                    # Root environment requirements
-├── misc/
-│   └── example_screenshots.png         # Demo screenshots
 │
 ├── model_training/                     # Model training & conversion pipeline
 │   ├── train_model.py                  # Main training script (Keras MobileNetV2)

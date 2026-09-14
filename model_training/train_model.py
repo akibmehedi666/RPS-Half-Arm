@@ -30,14 +30,14 @@ REFRESH_DATASET = False # set this to true for the first run colab. it will load
 
 # Training hyperparameters
 LR_FIRST_ROUND = 0.0001 # typically 0.0001
-EPOCHS_FIRST_ROUND = 1 # typically 10, reduce to 1 for initial test
+EPOCHS_FIRST_ROUND = 10 # typically 10, reduce to 1 for initial test
 LR_SECOND_ROUND = 0.000005  # typically 0.000001 to 0.000005
-EPOCHS_SECOND_ROUND = 1 # typically 200, reduce to 1 for initial test
+EPOCHS_SECOND_ROUND = 25 # typically 200, reduce to 1 for initial test
 EARLY_STOPPING_PATIENCE = 6
 
 # Saving the model
 MODEL_NAME = 'RockPaperScissors_model'
-MODEL_VERSION = 1  # the to use when saving the model
+MODEL_VERSION = 2  # the to use when saving the model
 
 
 def load_and_preprocess_dataset(data_src = 'tfds'):

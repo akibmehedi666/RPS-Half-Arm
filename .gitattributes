@@ -1,2 +1,18 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Auto-detect text files and perform LF normalization
+* text=auto eol=lf
+
+# Explicitly declare binary files that should never be modified by line-ending conversions
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+
+# Machine learning models and binary weights
+*.pb binary
+*.tflite binary
+*.bin binary
+*.h5 binary
+*.npy binary
+*.npz binary
